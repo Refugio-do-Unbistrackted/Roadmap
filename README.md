@@ -1,2 +1,3 @@
 # Roadmap
-Objetivos e Milestones do Servidor.
+
+Repositorio destinado ao desenvolvimento e transparencia sobre o desenvolvimento do Servidor.
